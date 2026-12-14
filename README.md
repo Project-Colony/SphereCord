@@ -18,16 +18,13 @@ Colony color themes.
 - Much more lightweight and faster than the official Discord app
 - Linux Screenshare with sound & wayland
 - Much better privacy, since Discord has no access to your system
+- Global keybinds, including push to talk (see [Global Keybinds](#global-keybinds))
 
 **Extra included changes**
 
 - Tray Customization with voice detection and notification badges
 - Command-line flags to toggle microphone and deafen status (Linux)
 - Custom Arguments from [this PR](https://github.com/Equicord/Equibop/pull/46)
-
-**Not fully Supported**:
-
-- Global Keybinds (Windows/macOS - use command-line flags on Linux instead)
 
 ## SphereCord Arguments
 
@@ -70,6 +67,31 @@ sudo pacman -U dist/spherecord-*.pacman
 ```
 
 `.deb` and `.rpm` packages are produced too (for Debian/Ubuntu and Fedora).
+
+## Global Keybinds
+
+Configure them in the SphereCord settings, or from Discord's Keybinds and Voice & Video settings.
+
+- **Windows, Linux (X11)**: Bind any keys or mouse buttons in the SphereCord keybind settings
+- **macOS**: Same as above, but SphereCord needs the Accessibility permission
+- **Linux (Wayland)**: Wayland doesn't let apps listen to global input. Enable global shortcuts in the SphereCord keybind settings and assign them in your system settings. This requires a desktop that supports the GlobalShortcuts portal, like GNOME or KDE
+
+You can also trigger actions from other programs, for example your compositor's keybinds:
+
+```sh
+spherecord --run-shortcut toggleMute
+# Append :down or :up to only press or release, e.g. for push to talk
+spherecord --run-shortcut pushToTalk:down
+spherecord --run-shortcut pushToTalk:up
+```
+
+For lower latency, send the same commands as lines to the socket at `$XDG_RUNTIME_DIR/spherecord.sock`:
+
+```sh
+echo "run-shortcut pushToTalk:down" | socat - UNIX-CONNECT:$XDG_RUNTIME_DIR/spherecord.sock
+```
+
+Run `spherecord --help` to see all actions.
 
 ## Building from Source
 

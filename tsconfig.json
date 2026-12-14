@@ -19,6 +19,7 @@
 
         "types": ["node", "@equicord/types"]
     },
-    "include": ["src/**/*", "packages/discord-rpc/src/**/*"],
-    "exclude": ["node_modules", "dist"]
+    "include": ["src/**/*", "packages/discord-rpc/src/**/*", "scripts/**/*"],
+    // bun:test has no installed types, so tsc skips the files run by `bun test`
+    "exclude": ["node_modules", "dist", "scripts/**/*.test.ts"]
 }

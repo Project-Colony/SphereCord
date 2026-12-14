@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.5.0](https://github.com/Project-Colony/SphereCord/compare/v3.4.0...v3.5.0) (2026-12-14)
+
+
+### Features
+
+* sync Equibop upstream through 3.3.6 ([dab1891](https://github.com/Project-Colony/SphereCord/commit/dab189156e230fe788c63bb575e9c377d26527c6))
+
+
+### Bug Fixes
+
+* keep lockfile and .updaterId in Data on portable builds ([b394fcc](https://github.com/Project-Colony/SphereCord/commit/b394fcc695b764adc44c88de7d0eba0817d93e22))
+* **libvesktop:** label Docker bind mount for SELinux ([0bf39fa](https://github.com/Project-Colony/SphereCord/commit/0bf39faa39fe0a7bc9cc5ce703aa9436d2bd6e46))
+* **linux:** restore unread taskbar badge ([97c587c](https://github.com/Project-Colony/SphereCord/commit/97c587c8f4add3ea6896694ee07699009b6303a1))
+* show unread badge on linux again ([0440482](https://github.com/Project-Colony/SphereCord/commit/0440482d4e5f2883fc5e2baef0340ee8399ce556))
+* use startequibop for flatpak autostart ([af0319b](https://github.com/Project-Colony/SphereCord/commit/af0319b498c7d03b52445ab249cab57ba1626f5a))
+
 ## [3.4.0](https://github.com/Project-Colony/SphereCord/compare/v3.3.7...v3.4.0) (2026-11-20)
 
 

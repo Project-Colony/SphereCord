@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.5.1](https://github.com/Project-Colony/SphereCord/compare/v3.5.0...v3.5.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* stop the endless loading screen with current Equicord builds ([40ef0da](https://github.com/Project-Colony/SphereCord/commit/40ef0da8873a4d4e30c2fa0fd7b85af7281ffb24))
+
 ## [3.5.0](https://github.com/Project-Colony/SphereCord/compare/v3.4.0...v3.5.0) (2026-12-14)
 
 

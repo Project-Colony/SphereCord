@@ -28,7 +28,7 @@ import { once } from "shared/utils/once";
 import { IpcEvents } from "../shared/IpcEvents";
 import { setBadgeCount } from "./appBadge";
 import { autoStart } from "./autoStart";
-import { VENCORD_QUICKCSS_FILE, VENCORD_THEMES_DIR } from "./constants";
+import { EQUIBOP_VERSION, VENCORD_QUICKCSS_FILE, VENCORD_THEMES_DIR } from "./constants";
 import { AppEvents } from "./events";
 import { getPlatformSpoofInfo } from "./gnuSpoofing";
 import { mainWin, showStartupError } from "./mainWindow";
@@ -66,7 +66,7 @@ if (IS_DEV) {
 }
 
 handleSync(IpcEvents.GET_SETTINGS, () => Settings.plain);
-handleSync(IpcEvents.GET_VERSION, () => app.getVersion());
+handleSync(IpcEvents.GET_VERSION, () => EQUIBOP_VERSION);
 handleSync(IpcEvents.GET_GIT_HASH, () => EQUIBOP_GIT_HASH);
 handleSync(IpcEvents.GET_ENABLE_HARDWARE_ACCELERATION, () => enableHardwareAcceleration);
 

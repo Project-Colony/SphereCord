@@ -25,7 +25,7 @@ import type SettingsPlugin from "@equicord/types/plugins/_core/settings";
 import { VesktopSettingsIcon } from "shared/icons";
 
 VesktopLogger.log("read if cute :3");
-VesktopLogger.log(`SphereCord v${VesktopNative.app.getVersion()}`);
+VesktopLogger.log(`SphereCord, based on Equibop v${VesktopNative.app.getVersion()}`);
 
 const { customEntries, customSections } = Vencord.Plugins.plugins.Settings as any as typeof SettingsPlugin;
 

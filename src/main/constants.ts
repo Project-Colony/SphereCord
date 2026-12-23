@@ -38,6 +38,11 @@ export const VENCORD_QUICKCSS_FILE = join(VENCORD_SETTINGS_DIR, "quickCss.css");
 export const VENCORD_SETTINGS_FILE = join(VENCORD_SETTINGS_DIR, "settings.json");
 export const VENCORD_THEMES_DIR = join(DATA_DIR, "themes");
 
+// Equicord decides which patches to apply from the Equibop version, and our own version is ahead of it.
+// Set this to the Equibop release we are synced with, on every sync and never without one: from 3.3.7 on,
+// Equicord applies the Equibop patches itself and calls VesktopPatchGlobals functions that must exist here.
+export const EQUIBOP_VERSION = "3.3.6";
+
 export const USER_AGENT = `SphereCord/${app.getVersion()} (https://github.com/Project-Colony/SphereCord)`;
 
 // dimensions shamelessly stolen from Discord Desktop :3
